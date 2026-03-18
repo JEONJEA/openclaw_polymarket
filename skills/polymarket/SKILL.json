@@ -1,0 +1,31 @@
+{
+  "name": "polymarket_trader",
+  "version": "1.0.0",
+  "description": "폴리마켓 실시간 가격 조회 및 URL 해석 도구",
+  "tools": [
+    {
+      "name": "check_polymarket_price",
+      "description": "특정 시장 ID의 현재 YES/NO 가격을 확인합니다.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "market_id": { "type": "string", "description": "시장 condition_id (0x...)" }
+        },
+        "required": ["market_id"]
+      },
+      "command": "/home/jeonjeaseo/poly-bot/venv/bin/python3 /home/jeonjeaseo/poly-bot/get_price.py"
+    },
+    {
+      "name": "get_id_from_url",
+      "description": "Polymarket 웹사이트 URL에서 시장 ID(condition_id)를 추출합니다.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "url": { "type": "string", "description": "폴리마켓 이벤트 페이지 URL" }
+        },
+        "required": ["url"]
+      },
+      "command": "/home/jeonjeaseo/poly-bot/venv/bin/python3 /home/jeonjeaseo/poly-bot/url_to_id.py"
+    }
+  ]
+}

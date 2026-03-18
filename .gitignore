@@ -1,0 +1,20 @@
+# 1. 환경 변수 및 비밀 키
+.env
+
+# 2. 파이썬 가상 환경
+venv/
+ENV/
+env/
+
+# 3. 파이썬 실행 시 생성되는 임시 파일
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 4. 운영체제 및 에디터 설정 파일
+.DS_Store
+.vscode/
+.idea/
+
+# 5. 로그 파일
+*.log
