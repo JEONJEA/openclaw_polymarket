@@ -9,7 +9,7 @@ WSL(우분투) 환경에서 프로젝트를 시작할 때마다 아래 명령어
 
 Bash
 # 프로젝트 폴더로 이동
-cd ~/poly-bot
+`cd ~/poly-bot
 
 # 가상 환경 활성화
 source venv/bin/activate
@@ -60,12 +60,12 @@ skill.json: OpenClaw와 파이썬 봇을 연결하는 인터페이스 정의서
 
 Bash
 # 1. 프로젝트 폴더 이동 및 가상환경 활성화
-cd ~/poly-bot
-source venv/bin/activate
+`cd ~/poly-bot
+`source venv/bin/activate
 
 # 2. OpenClaw 게이트웨이 시작
 # 이 명령어를 입력하면 로컬 스킬(Python 파일들)이 에이전트와 동기화됩니다.
-openclaw gate
+`openclaw gate
 터미널에 Gateway is running... 메시지가 뜨면 엔진이 정상적으로 가동된 것입니다.
 
 2. 작전 지시: 디스코드(Discord) 인터페이스
