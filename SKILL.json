@@ -59,6 +59,15 @@
         "required": ["market_id", "side", "outcome", "amount"]
       },
       "command": "/home/jeonjeaseo/poly-bot/venv/bin/python3 /home/jeonjeaseo/poly-bot/place_order.py"
-    }
+    },
+    {
+      "name": "get_my_balance",
+      "description": "사용자의 폴리마켓 지갑에 있는 USDC 잔고를 확인합니다. 현재 가용 자산을 파악할 때 사용합니다.",
+      "parameters": {
+      "type": "object",
+      "properties": {}
+      },
+      "command": "/home/jeonjeaseo/poly-bot/venv/bin/python3 /home/jeonjeaseo/poly-bot/get_balance.py"
+}
   ]
 }
