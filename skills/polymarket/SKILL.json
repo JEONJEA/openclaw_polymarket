@@ -26,6 +26,39 @@
         "required": ["url"]
       },
       "command": "/home/jeonjeaseo/poly-bot/venv/bin/python3 /home/jeonjeaseo/poly-bot/url_to_id.py"
+    },
+    {
+      "name": "find_markets_by_keyword",
+      "description": "특정 키워드(예: 'Bitcoin', 'Election')로 활발한 시장들을 검색합니다.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string", "description": "검색어" }
+        },
+        "required": ["query"]
+      },
+      "command": "/home/jeonjeaseo/poly-bot/venv/bin/python3 /home/jeonjeaseo/poly-bot/find_market.py"
+    },
+    {
+      "name": "get_my_balance",
+      "description": "내 폴리마켓 지갑의 잔고(USDC)를 확인합니다.",
+      "parameters": { "type": "object", "properties": {} },
+      "command": "/home/jeonjeaseo/poly-bot/venv/bin/python3 /home/jeonjeaseo/poly-bot/get_balance.py"
+    },
+    {
+      "name": "place_order",
+      "description": "실제로 매수 또는 매도 주문을 넣습니다. (투자 실행)",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "market_id": { "type": "string", "description": "시장 ID" },
+          "side": { "type": "string", "enum": ["BUY", "SELL"], "description": "매수 또는 매도" },
+          "outcome": { "type": "string", "enum": ["YES", "NO"], "description": "예측 방향" },
+          "amount": { "type": "number", "description": "투자 금액 (USD 단위)" }
+        },
+        "required": ["market_id", "side", "outcome", "amount"]
+      },
+      "command": "/home/jeonjeaseo/poly-bot/venv/bin/python3 /home/jeonjeaseo/poly-bot/place_order.py"
     }
   ]
 }
